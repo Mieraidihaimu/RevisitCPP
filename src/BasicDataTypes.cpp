@@ -83,4 +83,35 @@ void basicDataTypes() {
     auto a5 = "Hello World";
     auto a6 = {1, 2, 3, 4, 5};
     cout << "Auto: " << &a1 << endl;
+
+    // decltype - get type of expression
+    decltype(a1) a7 = 20;
+    cout << "Decltype: " << a7 << endl;
+
+    // nullptr instead of NULL
+    int* nullPtr = nullptr;
+    cout << "Nullptr: " << nullPtr << endl;
+
+    // Range-based for loop
+    vector<int> nums = {1, 2, 3, 4, 5};
+    cout << "Range-based for: ";
+    for (const auto& num : nums) {
+        cout << num << " ";
+    }
+    cout << endl;
+
+    // Structured bindings (C++17)
+    auto [x1, y1] = make_pair(10, 20);
+    cout << "Structured binding: x=" << x1 << ", y=" << y1 << endl;
+
+    // Initializer lists
+    vector<int> initList = {10, 20, 30};
+    cout << "Initializer list size: " << initList.size() << endl;
+
+    // Using std::optional (C++17)
+    // std::optional<int> optVal = std::nullopt;
+    // std::optional<int> optVal2 = 42;
+
+    // Using std::variant (C++17)
+    // std::variant<int, float, string> var = "hello";
 }
